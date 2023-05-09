@@ -1,5 +1,5 @@
 ## 🖥 Project
-- 프로젝트 소개
+- [프로젝트 소개](https://github.com/f-lab-edu/IMHERO/wiki)
 - [prototyping](https://github.com/f-lab-edu/IMHERO/wiki/prototyping)
 - use cases
 
