@@ -13,4 +13,4 @@
 
 ## 💡 Issue
 - 시스템 아키텍쳐 설계
-- issue2
+- other issues
