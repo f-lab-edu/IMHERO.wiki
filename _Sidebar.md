@@ -1,6 +1,6 @@
 ## 🖥 Project
 - 프로젝트 소개
-- prototyping
+- [prototyping](https://github.com/f-lab-edu/IMHERO/wiki/prototyping)
 - use cases
 
 ## 🪜 System Design
