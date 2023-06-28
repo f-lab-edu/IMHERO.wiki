@@ -5,6 +5,7 @@
 ## 🖥 개요
 
 - 단시간 내 트래픽 처리를 고려한 예매 사이트 백엔드 API repository 입니다.
+- [프로토타이핑 보러가기](https://ovenapp.io/view/F8MVC6X23FQj4LayLy0UCEouKvLj20bz/u5Um9)
 
 <br>
 
