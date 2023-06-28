@@ -4,19 +4,22 @@
 
 ## 🖥 개요
 
-- overview
+- 단시간 내 트래픽 처리를 고려한 예매 사이트 백엔드 API repository 입니다.
 
 <br>
 
 ## 📍 프로젝트 중점사항
 
-- pinpoint
+- 특정 시간 동안 트래픽이 급증하는 경우를 대비하여, 부하를 효과적으로 처리하기 위한 성능 향상에 초점을 맞추었습니다.
+- 서비스 계층까지의 테스트 커버리지를 100% 달성하는 것을 목표로 하였습니다.
+- 동시성 이슈를 해결하면서 단계적으로 성능도 향상시키는 방향을 고민하였습니다.
 
 <br>
 
 ## 🛠 사용 기술
 
-- tech stack
+- Java, Spring Boot, JPA, MySQL, Spock
+- NCP, Docker, Github Actions
 
 <br>
 
