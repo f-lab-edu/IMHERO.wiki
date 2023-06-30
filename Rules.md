@@ -1,6 +1,4 @@
 # commit conventions
-
-----------------------------
 ```
 <type>(<scope>): <subject>
 <BLANK LINE>
@@ -41,3 +39,14 @@ Scope could be anything specifying place of the commit change. For example $loca
 ```
 [#133] feat: 00 기능 추가
 ```
+
+참고자료: https://gist.github.com/stephenparish/9941e89d80e2bc58a153
+<br>
+
+---
+
+# git flows
+
+<img width="609" alt="git flows" src="https://github.com/f-lab-edu/IMHERO/assets/69712211/d31477cd-38b6-44bf-8f44-8a2cde5dbc40">
+
+- git flows를 준용하여 branch 전략을 가져간다.
