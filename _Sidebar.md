@@ -3,7 +3,7 @@
 - [prototyping](https://github.com/f-lab-edu/IMHERO/wiki/prototyping)
 
 ## 🪜 System Design
-- architecture
+- [architecture](https://github.com/f-lab-edu/IMHERO/wiki/Architecture)
 - ERD
 
 ## 🤝 Rules
