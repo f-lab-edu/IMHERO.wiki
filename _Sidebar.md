@@ -4,7 +4,7 @@
 
 ## 🪜 System Design
 - [architecture](https://github.com/f-lab-edu/IMHERO/wiki/Architecture)
-- ERD
+- [ERD](https://github.com/f-lab-edu/IMHERO/wiki/ERD)
 
 ## 🤝 Rules
 - commit conventions
