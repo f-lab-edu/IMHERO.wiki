@@ -19,8 +19,8 @@
 
 ## 🛠 사용 기술
 
-- Java, Spring Boot, JPA, MySQL, Spock
-- NCP, Docker, Github Actions
+- Java, Spring Boot, JPA, MySQL, Groovy, Spock
+- Naver Cloud Platform, Docker, Docker-Compose, Github Actions
 
 <br>
 
