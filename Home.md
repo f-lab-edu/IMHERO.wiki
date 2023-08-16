@@ -28,7 +28,7 @@
 
 - [history 보러가기](https://github.com/f-lab-edu/IMHERO/wiki/Architecture)
 
-<img width="1044" alt="architecture" src="https://github.com/f-lab-edu/IMHERO/assets/69712211/20d2e104-b8b0-42f0-bd27-e68b2a6f65c9">
+<img width="1047" alt="v2" src="https://github.com/f-lab-edu/IMHERO/assets/69712211/af3db2e7-31d0-4144-b914-63d916dcfb10">
 
 
 <br>
