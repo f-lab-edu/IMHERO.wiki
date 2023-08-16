@@ -11,5 +11,4 @@
 - [git flows](https://github.com/f-lab-edu/IMHERO/wiki/Rules#git-flows)
 
 ## 💡 Issue
-- 시스템 아키텍쳐 설계
-- other issues
+- [issues](https://github.com/f-lab-edu/IMHERO/wiki/Issues)
