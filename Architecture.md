@@ -1,9 +1,6 @@
 ## Latest
 <img width="1047" alt="v2" src="https://github.com/f-lab-edu/IMHERO/assets/69712211/af3db2e7-31d0-4144-b914-63d916dcfb10">
 
-## v.1.1
-
-<img width="1047" alt="v2" src="https://github.com/f-lab-edu/IMHERO/assets/69712211/af3db2e7-31d0-4144-b914-63d916dcfb10">
 
 ## v.1.0
 
